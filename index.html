@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#6d5efc">
+  <title>كتالوج الحلقات</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon.svg">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand" data-action="home" title="الرئيسية">
+      <span class="logo">📚</span>
+      <span class="brand-name">كتالوج الحلقات</span>
+    </div>
+    <div class="search">
+      <span class="search-ic">🔍</span>
+      <input id="globalSearch" type="search" placeholder="ابحث عن بوابة أو حلقة..." autocomplete="off">
+    </div>
+    <div class="top-actions">
+      <button id="btnBackup" class="icon-btn" title="نسخة احتياطية">💾</button>
+      <button id="btnTheme" class="icon-btn" title="المظهر">🌙</button>
+    </div>
+  </header>
+
+  <main id="app" class="container"></main>
+
+  <button id="fab" class="fab" title="إضافة">＋</button>
+
+  <div id="modalRoot"></div>
+  <div id="toastRoot" class="toast-root"></div>
+  <div id="lightbox" class="lightbox hidden"><img id="lbImg" src="" alt=""></div>
+
+  <script src="assets/db.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

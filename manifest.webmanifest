@@ -1,0 +1,14 @@
+{
+  "name": "كتالوج الحلقات",
+  "short_name": "الحلقات",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#0f1117",
+  "theme_color": "#6d5efc",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
